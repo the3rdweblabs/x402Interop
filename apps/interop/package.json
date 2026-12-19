@@ -21,8 +21,8 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.2",
-    "@lucide/astro": "^1.66.0",
-    "astro": "^7.4.12"
+    "@lucide/astro": "^1.73.0",
+    "astro": "^7.4.4"
   },
   "devDependencies": {
     "@types/node": "catalog:",
