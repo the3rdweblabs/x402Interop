@@ -529,8 +529,8 @@ importers:
         specifier: ^8.5.0
         version: 8.5.0(@typescript/typescript6@6.0.2)
       '@x402/aptos':
-        specifier: ^2.29.0
-        version: 2.29.0(got@11.8.6)
+        specifier: ^2.33.0
+        version: 2.33.0(got@11.8.6)
       '@x402/core':
         specifier: ^2.31.0
         version: 2.31.0
@@ -2860,8 +2860,8 @@ packages:
   '@vitest/spy@5.0.5':
     resolution: {integrity: sha512-lwJRExuH417257Q5wv9QYugN9IMJkoxcrKrYxGPQkBzl7wlNpTUxD/5yNX4ESKVUIShKPgkGchYPFMWOOk0wzw==}
 
-  '@x402/aptos@2.29.0':
-    resolution: {integrity: sha512-tEVzMPTKfemK+5OlpEPxguW+yzNi1+auin6B0Q7Gxooynv8dO1CxCqQDNFF6j8dLNmnNig/6Fmpi0mK5EWlxiw==}
+  '@x402/aptos@2.33.0':
+    resolution: {integrity: sha512-ftDdXYAczicyUouorx0jDGTJJWjZR4n1Bx0HEPX4aAywds1Z/GFroiOzzqYlibvJcILTUk9+6icGu9gnZ/0kRg==}
 
   '@x402/core@2.29.0':
     resolution: {integrity: sha512-fkS0JqVwHgczteDlwItLRipOlIzm28U9HWLvYnYpnNbfmepoBT/4ux7LjrR0xGD51JHoC8/r+Qo7uCfoAQYeuw==}
@@ -2871,6 +2871,9 @@ packages:
 
   '@x402/core@2.31.0':
     resolution: {integrity: sha512-7ToCOwHfftfFEERW5Mp6Fc5U1+JrtCLTkbQnEVsBl13IutltP9lWIBYi/J+zy8vQWaLUmACq8A2qywzdt/RRIQ==}
+
+  '@x402/core@2.33.0':
+    resolution: {integrity: sha512-F25PMAxQjcxvqg9ZqpQlyevOhvY2nRRkXBaRIP02wnG2fmVKjEMjChW3t22QBom8HmLolUJf3JfKNW+BmjPqHA==}
 
   '@x402/evm@2.29.0':
     resolution: {integrity: sha512-Gk4bJ6WoRR3jeT2+vERSPMSkSr1nRL5kjtVh14uoynRm8y+fGFH8xmvlGzuwKT0liA6OLjdr9xjZtN8i0WYk9g==}
@@ -5637,7 +5640,7 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      eventemitter3: 5.0.1
+      eventemitter3: 5.0.4
       js-base64: 3.9.5
       jwt-decode: 4.0.0
       poseidon-lite: 0.2.1
@@ -7475,10 +7478,10 @@ snapshots:
 
   '@vitest/spy@5.0.5': {}
 
-  '@x402/aptos@2.29.0(got@11.8.6)':
+  '@x402/aptos@2.33.0(got@11.8.6)':
     dependencies:
       '@aptos-labs/ts-sdk': 5.2.1(got@11.8.6)
-      '@x402/core': 2.29.0
+      '@x402/core': 2.33.0
     transitivePeerDependencies:
       - got
 
@@ -7491,6 +7494,10 @@ snapshots:
       zod: 4.6.7
 
   '@x402/core@2.31.0':
+    dependencies:
+      zod: 4.6.7
+
+  '@x402/core@2.33.0':
     dependencies:
       zod: 4.6.7
 
